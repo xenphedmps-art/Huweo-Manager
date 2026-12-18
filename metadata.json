@@ -1,0 +1,6 @@
+{
+  "name": "NetGuard HG - Huawei HG8245W5 Router Manager",
+  "description": "Manage Huawei HG8245W5 (192.168.100.1) WiFi devices, block or unblock access, monitor live download and upload speeds, and export a ready-to-build Android APK project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
